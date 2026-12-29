@@ -2,7 +2,7 @@
 
 The Xbox 360 puzzle game Hexic HD, playable in your browser. Port by mym (Phaaze Games).
 
-**[Play it here](https://YOUR-NAME.github.io/YOUR-REPO/)**
+**[Play it here](https://interloper-mym.github.io/Hexic-hd-web/)**
 
 Rotate groups of three hexagons to line up matching colours. Surround a piece with six of one colour to make a starflower, and defuse the bombs before they count down to zero.
 
